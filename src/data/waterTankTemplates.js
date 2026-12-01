@@ -16,11 +16,13 @@ const data = [
     "qty": 10450,
     "rate": 15.5,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and 150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -63,11 +65,13 @@ const data = [
     "qty": 11550,
     "rate": 14.5,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -110,11 +114,13 @@ const data = [
     "qty": 15300,
     "rate": 14,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -157,11 +163,13 @@ const data = [
     "qty": 20000,
     "rate": 14,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -204,11 +212,13 @@ const data = [
     "qty": 26434,
     "rate": 13,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and    Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -251,11 +261,13 @@ const data = [
     "qty": 34000,
     "rate": 13.5,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and   Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -298,11 +310,13 @@ const data = [
     "qty": 50602,
     "rate": 13.5,
     "nos": 2,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -345,11 +359,13 @@ const data = [
     "qty": 6100,
     "rate": 16,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "Payment – 90% Advance.",
       "Water and electricity for erection – Client Scope.",
+      "Payment-against payment",
+      "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [
@@ -392,11 +408,13 @@ const data = [
     "qty": 8400,
     "rate": 15,
     "nos": 1,
-    "generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.",
-    "notes": [
+"generalDesc": "1. General\nPrecast single-mould underground sump manufactured under factory-controlled conditions for superior quality and leak-proof performance.\n2. Construction\nMonolithic RCC base and walls 150 mm thick and \n150 mm  RCC precast cover slab with  2' × 2' inspection manhole and Internal cementitious waterproof coating.\n3. Materials\nRMC M40 grade of concrete  with specially formulated  admixtures.\nDual layer reinfocement using Fe 550D TMT steel. \nControlled curing for consistent strength and quality.\n4. Features\nLeak-proof, crack-resistant, corrosion-resistant, low maintenance, and built for long-term underground water storage.\n5. Jointing, Sealing & Waterproofing\nAll joints sealed with non-shrink grout for watertightness. Reinforced concrete haunches provided at internal corners. Internal surfaces finished with cementitious waterproof coating.",    "notes": [
       "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
-      "Payment – Against Payment.",
+      "Transportation : Free",
+      "Eraction Crane : Client scope",
+      "Payment-against payment",
       "Water and electricity for erection – Client Scope.",
+      "Site cleaning, excavation, PCC work, and backfilling – Client Scope.",
       "All disputes are subject to Coimbatore jurisdiction only."
     ],
     "bank": [

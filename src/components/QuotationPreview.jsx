@@ -27,7 +27,12 @@ export default function QuotationPreview() {
 
   return (
     <div id="quotationPdf" className="quotation-page">
-      <img src={companyDetails.header} alt="Velan Concast" className="q-header" />
+      <div className="q-header-wrap">
+        <img src={companyDetails.header} alt="Velan Concast" className="q-header" />
+        {(product === 'Water Tank' || product === 'Septic Tank') && (
+          <div className="q-header-email">velanconcast@gmail.com</div>
+        )}
+      </div>
       <h1 className="q-title">Quotation</h1>
       <div className="q-info">
         <div className="q-info-left">
@@ -60,7 +65,7 @@ export default function QuotationPreview() {
             <td className="q-desc">
               {String(template.generalDesc || '').split('\n').map((line, i) => (
                 <React.Fragment key={i}>
-                  {/^\s*\d+\.\s+(General|Construction|Materials|Features)/i.test(line) ? (
+                  {/^\s*\d+\.\s+(General|Construction|Materials|Features|Jointing)/i.test(line) ? (
                     <span className="q-heading-red">{line}</span>
                   ) : (
                     line
@@ -112,27 +117,95 @@ export default function QuotationPreview() {
   );
 }
 
-function renderNotes(notes, transportLine, craneLine, coreCutCharges, coreCutChargeValue, coreCutChargeMode) {
-  // notes array excludes transportation/crane; original order: transport & crane sit between
-  // water/electricity note and "All disputes" note in original templates
+
+
+function renderNotes(
+  notes,
+  transportLine,
+  craneLine,
+  coreCutCharges,
+  coreCutChargeValue,
+  coreCutChargeMode
+) {
   const items = [];
-  for (const n of notes) {
-    items.push({ text: n });
-    if (/water and electricity/i.test(n)) {
-      items.push({ text: `Transportation – ${transportLine}` });
-      items.push({ text: `Crane for unloading and erection – ${craneLine}` });
-      if (coreCutCharges) {
-        items.push({ text: `Core Cut Charges – ${coreCutChargeMode === 'client' ? 'Client Scope.' : (coreCutChargeValue ? coreCutChargeValue + '/--Pay to direct party.' : '0')}` });
+
+  for (let i = 0; i < notes.length; i++) {
+    let text = notes[i];
+
+    // Note 2: Transport
+    if (i === 1) {
+      const isClientScope =
+        /client scope|transport charges at actuals/i.test(transportLine || '');
+
+      const amountMatch = (transportLine || '').match(
+        /([\d,.]+)\s*\/--\s*pay\s*to\s*direct\s*party/i
+      );
+
+      if (isClientScope) {
+        text =
+          'Transport : Transport Charges at actuals shall be borne by the client';
+      } else if (amountMatch) {
+        text = `Transport : ${amountMatch[1]}/-- Pay To Direct Party`;
+      } else {
+        text = `Transport : ${transportLine || ''}`;
       }
     }
+
+    // Note 3: Crane
+    if (i === 2) {
+      const isClientScope =
+        /client scope|eraction crane|crane charges at actuals/i.test(
+          craneLine || ''
+        );
+
+      const amountMatch = (craneLine || '').match(
+        /([\d,.]+)\s*\/--\s*pay\s*to\s*direct\s*party/i
+      );
+
+      if (isClientScope) {
+        text =
+          'Eraction Crane : Crane Charges at actuals shall be borne by the client, subject to site condition and availability';
+      } else if (amountMatch) {
+        text = `Crane : ${amountMatch[1]}/-- Pay To Direct Party`;
+      } else {
+        text = `Crane : ${craneLine || ''}`;
+      }
+    }
+
+    items.push({
+      text,
+      isRed: i === 1 || i === 2,
+    });
+
+    // Insert Corecut Charges after Note 3
+    if (i === 2 && coreCutCharges) {
+      let coreCutText = 'Corecut Charges :';
+
+      if (coreCutChargeMode === 'client') {
+        coreCutText = 'Corecut Charges : Client Scope';
+      } else if (coreCutChargeValue !== '') {
+        coreCutText = `Corecut Charges : ${coreCutChargeValue}/-- Pay To Direct Party`;
+      }
+
+      items.push({
+        text: coreCutText,
+        isRed: true,
+      });
+    }
   }
-  return items.map((it, i) => {
-    const num = i + 1;
-    const isRed = num >= 4 && num <= 6;
-    return (
-      <li key={i} style={isRed ? { color: '#c00000', fontWeight: 'bold' } : undefined}>
-        {it.text}
-      </li>
-    );
-  });
+
+  return items.map((it, i) => (
+    <li
+      key={i}
+      style={
+        it.isRed
+          ? { color: '#c00000', fontWeight: 'bold' }
+          : undefined
+      }
+    >
+      {it.text}
+    </li>
+  ));
 }
+
+

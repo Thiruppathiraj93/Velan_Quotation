@@ -36,3 +36,13 @@
 .q-notes ol { margin-left: 22px; margin-top: 4px; }
 .q-notes li { margin-bottom: 2px; }
 .q-bank div { white-space: pre-line; }
+
+.q-header-wrap { position: relative; }
+.q-header-email {
+  position: absolute;
+  right: 0;
+  bottom: -20px;
+  font-size: 15px;
+  color: #0070C0;
+  font-weight: bold;
+}

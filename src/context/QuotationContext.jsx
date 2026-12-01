@@ -186,34 +186,64 @@ export function QuotationProvider({ children }) {
     return `${template.transport.prefix}${value}${template.transport.suffix}`;
   }, [template, form.transportation, form.transportationMode]);
 
-  const craneLine = useMemo(() => {
-    if (!template || !template.crane) return '';
+  
+const craneLine = useMemo(() => {
+  if (!template || !template.crane) return '';
 
-    if (form.craneMode === 'client') {
-      return template.crane.isClientScope
-        ? template.crane.original
-        : 'Client Scope.';
-    }
+  const originalCraneLine = template.crane.original || '';
 
-    const value =
-      form.crane ||
-      (template.crane.isClientScope ? '' : template.crane.number);
+  const cleanCraneLine =
+    template.product === 'Water Tank' ||
+    template.product === 'Septic Tank'
+      ? originalCraneLine.replace(
+          /^Crane\s*:\s*(?=Eraction Crane\s*:)/i,
+          ''
+        )
+      : originalCraneLine;
 
-    if (!value) {
-      return (
-        template.crane.original ||
-        template.cranePart ||
-        'Client Scope.'
-      );
-    }
+  if (form.craneMode === 'client') {
+    return template.crane.isClientScope
+      ? cleanCraneLine
+      : 'Client Scope.';
+  }
 
-    if (template.crane.isClientScope) {
-      return `${value}/-- Pay to direct party.`;
-    }
+  const value =
+    form.crane ||
+    (template.crane.isClientScope ? '' : template.crane.number);
 
-    return `${template.crane.prefix}${value}${template.crane.suffix}`;
-  }, [template, form.crane, form.craneMode]);
+  if (!value) {
+    return (
+      cleanCraneLine ||
+      template.cranePart ||
+      'Client Scope.'
+    );
+  }
 
+  if (template.crane.isClientScope) {
+    return `${value}/-- Pay to direct party.`;
+  }
+
+  return `${template.crane.prefix}${value}${template.crane.suffix}`;
+}, [template, form.crane, form.craneMode]);
+  const coreCutLine = useMemo(() => {
+  if (!form.coreCutCharges) return '';
+
+  if (form.coreCutChargeMode === 'client') {
+    return 'Corecut Charges : Client Scope.';
+  }
+
+  const value = form.coreCutChargeValue;
+
+  if (!value) {
+    return 'Corecut Charges :';
+  }
+
+  return `Corecut Charges : ${value}/-- Pay to Direct Party.`;
+}, [
+  form.coreCutCharges,
+  form.coreCutChargeValue,
+  form.coreCutChargeMode,
+]);
   const setTransportation = (v) => update({ transportation: v });
   const setCrane = (v) => update({ crane: v });
   const setRate = (v) => update({ rate: v });
@@ -279,6 +309,7 @@ export function QuotationProvider({ children }) {
         capacityDisplayText,
         transportLine,
         craneLine,
+        coreCutLine,
         setTransportation,
         setCrane,
         setRate,
