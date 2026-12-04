@@ -344,4 +344,12 @@ const data = [
   }
 ];
 
-export default data;
+const enabledCapacities = new Set([
+  '6100 Lit',
+  '8400 Lit',
+  '11550 Lit',
+  '15300 Lit',
+  '34000 Lit',
+]);
+
+export default data.filter(({ capacity }) => enabledCapacities.has(capacity));

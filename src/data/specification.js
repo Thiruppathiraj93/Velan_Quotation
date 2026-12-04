@@ -7,19 +7,17 @@ export const specifications = {
     { capacity: "11550", label: "11550 Lit Water Tank Spec", file: "/specification/water-tank/11550%20spec.pdf" },
     { capacity: "15300", label: "15300 Lit Water Tank Spec", file: "/specification/water-tank/15300%20spec.pdf" },
     { capacity: "20000", label: "20000 Lit Water Tank Spec", file: "/specification/water-tank/20000%20spec.pdf" },
-    { capacity: "26434", label: "26434 Lit Water Tank Spec", file: "/specification/water-tank/26434%20spec.pdf" },
+    { capacity: "26400", label: "26400 Lit Water Tank Spec", file: "/specification/water-tank/26400%20spec.pdf" },
     { capacity: "34000", label: "34000 Lit Water Tank Spec", file: "/specification/water-tank/34000%20spec.pdf" },
     { capacity: "50602", label: "50602 Lit Water Tank Spec", file: "/specification/water-tank/50602%20spec.pdf" },
   ],
 
   septicTank: [
-    { capacity: "6100", label: "6100 Lit Septic Tank Spec", file: "/specification/septic-tank/6100%20st.pdf" },
-    { capacity: "8400", label: "8400 Lit Septic Tank Spec", file: "/specification/septic-tank/8400%20st.pdf" },
-    { capacity: "10450", label: "10450 Lit Septic Tank Spec", file: "/specification/septic-tank/10450%20st.pdf" },
-    { capacity: "11550", label: "11550 Lit Septic Tank Spec", file: "/specification/septic-tank/11550%20ST.pdf" },
-    { capacity: "15300", label: "15300 Lit Septic Tank Spec", file: "/specification/septic-tank/15300%20st.pdf" },
-    { capacity: "34000", label: "34000 Lit Septic Tank Spec", file: "/specification/septic-tank/34000st.pdf" },
-    { capacity: "50602", label: "50602 Lit Septic Tank Spec", file: "/specification/septic-tank/50602st.pdf" },
+    { capacity: "6100", label: "6100 Lit Septic Tank Spec", file: "/specification/septic-tank/6100%20st%20spec.pdf" },
+    { capacity: "8400", label: "8400 Lit Septic Tank Spec", file: "/specification/septic-tank/8400%20%20st%20spec.pdf" },
+    { capacity: "11550", label: "11550 Lit Septic Tank Spec", file: "/specification/septic-tank/11550%20st%20spec.pdf" },
+    { capacity: "15300", label: "15300 Lit Septic Tank Spec", file: "/specification/septic-tank/15300%20st%20spec.pdf" },
+    { capacity: "34000", label: "34000 Lit Septic Tank Spec", file: "/specification/septic-tank/34000%20st%20spec.pdf" },
   ],
 
   room: [
